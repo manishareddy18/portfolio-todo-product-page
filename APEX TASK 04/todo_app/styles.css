@@ -1,0 +1,19 @@
+body {
+  font-family: sans-serif;
+  padding: 2rem;
+}
+
+input {
+  padding: 0.5rem;
+  width: 200px;
+}
+
+button {
+  padding: 0.5rem;
+  margin-left: 5px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
